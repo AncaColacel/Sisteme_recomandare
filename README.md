@@ -15,6 +15,16 @@ Acest repository conține rezolvările și temele practice realizate în cadrul 
 - **Dataset:** `books.csv` (6.810 cărți cu atribute precum autor, rating, descriere, categorii, pagini).
 - **Fișiere:** Script API (`recombee_properties.py`), configurare variabile de mediu (`.env` / `.env.example`) și documentația aferentă (`README.md`).
 
+### 🔹 [Laboratorul 03: Recombee — Trimitere Items](lab03/)
+- **Descriere:** Popularea catalogului Recombee cu item-urile din dataset folosind cereri optimizate de tip Batch.
+- **Dataset:** `books.csv` (6.810 cărți încărcate cu atribute complete).
+- **Fișiere:** Script API (`recombee_items.py`), configurare variabile de mediu (`.env` / `.env.example`) și documentația aferentă (`README.md`).
+
+### 🔹 [Laboratorul 04: Dezvoltarea unei ontologii în WebProtégé](lab04/)
+- **Descriere:** Proiectarea și implementarea unei ontologii OWL/RDF pentru domeniul Pizza în Stanford WebProtégé.
+- **Elemente:** Ierarhie completă de clase (`Pizza`, `Topping`, `Person`), 3 proprietăți de obiect, 3 proprietăți de date, 6 instanțe/indivizi și identificare securizată cu hash SHA-256.
+- **Fișiere:** Documentație (`README.md`), fișier predare link Moodle (`ontologie.txt`), script hash (`my_hash.py`).
+
 ---
 
 ## 🛠️ Instalare și Rulare
