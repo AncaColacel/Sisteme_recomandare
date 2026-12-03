@@ -25,6 +25,16 @@ Acest repository conține rezolvările și temele practice realizate în cadrul 
 - **Elemente:** Ierarhie completă de clase (`Pizza`, `Topping`, `Person`), 3 proprietăți de obiect, 3 proprietăți de date, 6 instanțe/indivizi și identificare securizată cu hash SHA-256.
 - **Fișiere:** Documentație (`README.md`), fișier predare link Moodle (`ontologie.txt`), script hash (`my_hash.py`).
 
+### 🔹 [Laboratorul 05: Similaritatea cărților cu cosine similarity](lab05/)
+- **Descriere:** Calcularea similarității dintre descrierile cărților folosind TF-IDF și cosine similarity.
+- **Dataset:** `books.csv` cu 6.810 de cărți; 6.548 descrieri ne-goale folosite în calcul.
+- **Fișiere:** Script de calcul (`book_similarity.py`), matricea de similaritate (`cosine_similarity_matrix.npz`), indexul cărților (`book_index.csv`) și documentația (`README.md`).
+
+### 🔹 [Laboratorul 06: Recombee — Interacțiuni și recomandări](lab06/)
+- **Descriere:** Generarea utilizatorilor și a interacțiunilor `AddDetailView`, trimiterea lor în loturi (`Batch`) și solicitarea recomandărilor pentru `demo_user` prin API-ul Recombee.
+- **Dataset:** Același `books.csv` de la laboratorul 3; `isbn13` este folosit ca ID al item-ului.
+- **Fișiere:** Script de interacțiuni și recomandări (`recombee_interactions.py`), documentație și rezultate (`ro/README.md`), fișier cu linkul repository-ului pentru predare (`LINK_REPO.txt`).
+
 ---
 
 ## 🛠️ Instalare și Rulare
